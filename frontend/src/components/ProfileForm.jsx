@@ -47,7 +47,7 @@ const ProfileForm = ({ onSubmit, editProfile, clearEdit }) => {
     if (!formData.address.trim()) {
       newErrors.address = "Address is required";
     }
-
+    
     setErrors(newErrors);
 
     return Object.keys(newErrors).length === 0;
